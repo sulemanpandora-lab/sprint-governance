@@ -1,0 +1,6 @@
+# Jira API token - never commit this
+.jira-token.txt
+*.token.txt
+
+# Generated report
+sprint-report.html
